@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-sonnet-5-6-free-desktop",
+  "version": "2.6.0",
+  "description": "JavaScript ESM CLI budget and MCP workspace planner for Claude Code Sonnet 5.6",
+  "type": "module",
+  "bin": {
+    "claude-sonnet56": "./src/sonnetCli.mjs"
+  },
+  "scripts": {
+    "budget": "node src/sonnetCli.mjs budget --in-k 250 --out-k 20",
+    "workspace": "node src/sonnetCli.mjs workspace --project demo"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
